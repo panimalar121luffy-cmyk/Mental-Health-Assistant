@@ -19,3 +19,5 @@ During my internship, I developed a Python‑based Mental Health Assistant that 
 
 OUTPUT:
 
+
+<img width="1056" height="179" alt="p3" src="https://github.com/user-attachments/assets/885ea77c-0358-4e0b-abfc-109fc844cf7d" />
